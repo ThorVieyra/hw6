@@ -1,0 +1,4 @@
+[00:00:01.169] Server  LOG      ✓ Ready in 782ms
+[00:00:13.587] Browser INFO    fetchTasks: trying https://tfrphhhkshuddgtwprjz.supabase.co/functions/v1/make-server-bbbbe069/tasks
+[00:00:17.397] Browser INFO    fetchTasks: trying https://tfrphhhkshuddgtwprjz.supabase.co/functions/v1/make-server-bbbbe069/tasks
+[00:00:17.397] Browser INFO    %c%s %s color: rgba(124, 124, 124, 0.75) fetchTasks: trying https://tfrphhhkshuddgtwprjz.supabase.co/functions/v1/make-server-bbbbe069/tasks
